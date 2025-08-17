@@ -1,4 +1,4 @@
-
+graph TD;
     Client[Клиентское приложение] -->|HTTP запросы| API[API Gateway];
     API --> AuthService[Сервис аутентификации];
     API --> ProductService[Сервис продуктов];
