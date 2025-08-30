@@ -17,7 +17,7 @@
 **POST** /users/auth - авторизация пользователя.\
 **POST** /users/recover-password - восстановление пароля.\
 **GET** /users/{id} - получение пользователя по ID.\
-**GET** /users - получение всех пользователей с заданным фильтром подписки.
+**GET** /users - получение всех пользователей по фильтру.
 
 **POST** /users/{userId}/subscriptions/create-or-update - cоздание/обновление подписки пользователя.\
 **DELETE** /users/{userId}/subscriptions/clear - удаление подписки пользователя.\
