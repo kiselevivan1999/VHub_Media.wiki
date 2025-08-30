@@ -24,7 +24,7 @@
 **POST** /users/subscriptions/users - получить всех пользователей, у которых подписка удовлетворяет фильтру.
 
 **POST** /users/reviews/new - создание новой рецензии на фильм.\
-**DELETE** /users/reviews/delete - удаление рецензии по ID.\
+**DELETE** /users/reviews/delete/{id} - удаление рецензии по ID.\
 **POST** /users/reviews/like - поставить лайк на рецензию.
 
 **POST** /users/rights/grant - добавление прав модератора (**только для админа**).\
