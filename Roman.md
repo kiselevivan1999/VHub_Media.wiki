@@ -1,5 +1,5 @@
 # Схема взаимодействия сервисов (MVP)
-<img width="748" height="681" alt="Схема взаимодействия сервисов" src="https://github.com/user-attachments/assets/75743a68-21ec-49ae-925b-0dd28ebfa800" />
+<img width="960" height="782" alt="Схема взаимодействия сервисов" src="https://github.com/user-attachments/assets/3a02e6ff-03e3-46bb-993b-361f97e39681" />
 
 ## Endpoints (MVP)
 ### *<u>MediaService</u>*
